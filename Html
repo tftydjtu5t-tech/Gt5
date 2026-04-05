@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Real Glass Login</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to top,#0f0c29,#302b63,#24243e);
+overflow:hidden;
+}
+
+/* stars */
+body::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:
+radial-gradient(2px 2px at 20% 30%,white,transparent),
+radial-gradient(2px 2px at 70% 60%,white,transparent),
+radial-gradient(1px 1px at 40% 80%,white,transparent),
+radial-gradient(2px 2px at 90% 20%,white,transparent),
+radial-gradient(1px 1px at 10% 70%,white,transparent);
+opacity:.6;
+}
+
+/* mountain */
+body::after{
+content:"";
+position:absolute;
+bottom:0;
+width:100%;
+height:45%;
+background:linear-gradient(to top,#000000cc,transparent);
+clip-path: polygon(
+0% 100%, 
+0% 65%, 
+15% 75%, 
+25% 60%, 
+40% 78%, 
+55% 62%, 
+70% 80%, 
+85% 60%, 
+100% 75%, 
+100% 100%
+);
+}
+
+/* login card */
+.login-box{
+position:relative;
+width:330px;
+padding:40px;
+border-radius:20px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,0.15);
+box-shadow:0 20px 60px rgba(0,0,0,.6);
+text-align:center;
+color:white;
+}
+
+.login-box h2{
+margin-bottom:25px;
+font-weight:500;
+}
+
+.input-box{
+margin:15px 0;
+}
+
+.input-box input{
+width:100%;
+padding:13px;
+border:none;
+outline:none;
+border-radius:30px;
+background:rgba(255,255,255,0.15);
+color:white;
+}
+
+.input-box input::placeholder{
+color:#ddd;
+}
+
+.options{
+display:flex;
+justify-content:space-between;
+font-size:12px;
+margin:15px 0;
+}
+
+.options a{
+color:#fff;
+text-decoration:none;
+}
+
+button{
+width:100%;
+padding:13px;
+border:none;
+border-radius:30px;
+background:white;
+color:#302b63;
+font-weight:bold;
+cursor:pointer;
+}
+
+p{
+margin-top:15px;
+font-size:13px;
+}
+</style>
+
+</head>
+
+<body>
+<div class="login-box">
+<h2>Login</h2>
+
+<div class="input-box">
+<input type="text" id="username" placeholder="Username">
+</div>
+
+<div class="input-box">
+<input type="password" id="password" placeholder="Password">
+</div>
+
+<div class="options">
+<label>
+<input type="checkbox" onclick="togglePassword()"> Hide password
+</label>
+</div>
+
+<button onclick="login()">Login</button>
+
+<p id="error" style="color:#ffb3b3;"></p>
+<a href="#" onclick="forgot()">Forgot Password?</a>
+</div>
+
+<script>
+function forgot(){
+window.location.href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=maqni9u";
+
+}
+function togglePassword(){
+var pass = document.getElementById("password");
+
+if(pass.type === "password"){
+pass.type = "text";
+}else{
+pass.type = "password";
+}
+}
+
+function login(){
+
+var username = document.getElementById("username").value;
+var password = document.getElementById("password").value;
+
+if(username == "5" && password == "GT"){
+window.location.href = "https://youtube.com/shorts/6FKlDeBj72I?si=dqFFlUBO-RkLBqZm";
+}
+else{
+document.getElementById("error").innerHTML = "Wrong username or password";
+}
+
+}
+
+
+</script>
+
+</body>
+</html>
